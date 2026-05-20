@@ -1,0 +1,29 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Ahmed Kamali",
+      "email": "ahmed@etablissement.ma",
+      "phone": "+212122222222"
+    },
+    {
+      "id": "2",
+      "name": "Sara Mamoun",
+      "email": "sara@etablissement.ma",
+      "phone": "+21233333333"
+    },
+    {
+      "name": "rihab",
+      "email": "rihab@gmail.com",
+      "phone": "098765432",
+      "id": "B63DX36fPPQ"
+    },
+    {
+      "name": "rihab ",
+      "email": "RIHAB@GMAIL.COM",
+      "phone": "123456789",
+      "id": "nort7gwgYBw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
